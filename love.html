@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>إلى أغلى إنسانة ❤️</title>
+    <style>
+        body { background-color: #fff0f3; display: flex; justify-content: center; align-items: center; min-height: 100vh; margin: 0; font-family: 'Arial', sans-serif; text-align: center; overflow-x: hidden; }
+        .card { background: white; padding: 30px; border-radius: 30px; box-shadow: 0 15px 35px rgba(255, 77, 109, 0.2); max-width: 500px; width: 90%; z-index: 10; border: 2px solid #ffb3c1; margin: 20px; }
+        h1 { color: #ff4d6d; font-size: 24px; }
+        p { color: #590d22; line-height: 1.8; font-size: 17px; white-space: pre-wrap; text-align: right; }
+        button { background: #ff4d6d; color: white; border: none; padding: 15px 30px; border-radius: 50px; font-size: 18px; cursor: pointer; transition: 0.3s; margin-top: 20px; font-weight: bold; width: 100%; }
+        button:hover { background: #c9184a; transform: scale(1.05); }
+        .hidden { display: none; }
+        .heart-icon { font-size: 50px; margin-bottom: 10px; animation: pulse 1.5s infinite; }
+        @keyframes pulse { 0% { transform: scale(1); } 50% { transform: scale(1.1); } 100% { transform: scale(1); } }
+        @keyframes fall { to { transform: translateY(110vh) rotate(360deg); } }
+        .date-tag { background: #ff4d6d; color: white; padding: 5px 15px; border-radius: 20px; font-size: 14px; display: inline-block; margin-bottom: 15px; }
+        .heart-fall { position: fixed; top: -20px; user-select: none; pointer-events: none; }
+    </style>
+</head>
+<body>
+
+<div class="card">
+    <div id="step1">
+        <div class="heart-icon">❤️</div>
+        <h1>تحبين يوسف؟</h1>
+        <button onclick="startApp()">إي أحبه</button>
+    </div>
+
+    <div id="step2" class="hidden">
+        <div class="heart-icon">🤨</div>
+        <h1>جذابة ما تحبينه!</h1>
+        <p style="text-align:center;">اضغطي مرة ثانية إذا صدق تحبينه..</p>
+        <button onclick="next(2)">والله أحبه!</button>
+    </div>
+
+    <div id="step3" class="hidden">
+        <div class="heart-icon">😘</div>
+        <h1>يوسف بعد يحبك ويموت فيك</h1>
+        <p style="text-align:center;">اضغطي إذا فيك فضول..</p>
+        <button onclick="showFinal()">فيني فضول ✨</button>
+    </div>
+
+    <div id="final" class="hidden">
+        <div class="date-tag">14 Feb 12:00 PM</div>
+        <div class="heart-icon">💖</div>
+        <p id="loveSpeech">
+أول شي أنا أحبج وأكثر وأغلى حب يابعد الدنيا.. أحلى غلط سويته هو غلطي لما ضفتج تدرين؟ وتدرين أنج أغلى وأحسن شخص دخل بحياتي كلها؟ 
+
+انتي بالنسبة لي مو شي عادي انتي بالنسبة لي كلشي حرفياً.. وتدرين أنج أحسن وأفضل إنسانة أشتاق لها حتى لو توني مكلمج؟ وتدرين أني أحبج لدرجة ماقدر أوصفها؟ غيابج حيل حيل يضيق خاطري وبرودج بعد.. ووجودج يفتح لي دنيا مالها مثيل كأني بالجنة وأنا والله بالدنيا.. 
+
+وفيه مقولة سمعتها من طلال مداح ( لو حبك يهد الحيل والله لا أهد حيلي وأحبك ) ويقول مساعد الرشيدي: ( حاولت أحبك زود عن باقي الناس واثريني نسيت الناس من زود حبك ). تدرين كلامهم ماينطبق علي؟ ليه؟ لأني أنا أحبج أكثر من ما تتخيلين.. أنا أحبج مثل ياخي مدري عجزت أوصف أحبج مثل مثل مثللل… إي مثل الكون وتفاصيله مثله ومثل نجومه وكواكبه وتفاصيله الجمالية تذكرني فيج لأنج أجمل وحدة شفتها بحياتي. 
+
+أوه صح نسيت أقولج ترا الكون يتوسع كل ثانية وأنا ضربت الكون مثل لحبي لج.. أنا فتحت لج قلبي اللي قفلته عن الغير وغدا مكانج يسار صدري غالي بالحيللل.. عطيتج كل ما أملك ولك قلبي حبٍ ماله لا أول ولا تالي.. مابي غيرج لو البشر علي طوابييررر على شوف العين ومكتفي فيج وبنيت يمج آمالي.. 
+
+وتدرين كل ما أفكر فيج أحس الدنيا تهدأ وتبتسم لي أحس أني أملك كل شي وأن مافيني نقص.. انتي مثل النسمة اللي تمر على قلبي وتخليه يرتاح ومثل النور اللي يشرق بعيوني كل ما انطريتي.. انتي مو بس حب انتي راحة وسكون وأنس بس ماينتهي.. أحبج بطريقتي اللي ماتوصفها كلمات ولا تشرحها حروف.. أحبج لأنج انتي المعنى الحقيقي للسعادة.. يشهد ربي علي أنج أجمل نعمة بحياتي كاملة يا حظي فيج يا أجمل أيامي.. أحبج ياعافية قلبي.. أحبج ياسعادتي وراحتي.. أحبج يا أعز إنسانة بحياتي الله يديمج لي طول العمر.. 
+
+وحاب أعتذر على مابدر مني أمس ماكنتي تستحقين كذا.. ودي أقتل نفسي وأفتك.. تدرين أني تضايقت وزعلت أكثر منج والله أني أحبج وأبيلج الخير بس قسم لحظة غضب وآسف حيللل.. ولج عيوني لو تبينهم عطيتج بس انتي بعد غلطتي وكلنا غلطنا وآسف يابعد الدنيا كلها.
+        </p>
+    </div>
+</div>
+
+<audio id="myMusic" loop preload="auto">
+    <source src="https://www.mboxdrive.com/agla_mn_rohi.mp3" type="audio/mpeg">
+</audio>
+
+<script>
+    var audio = document.getElementById('myMusic');
+
+    function startApp() {
+        // تشغيل الصوت عند أول لمسة
+        audio.play().catch(e => console.log("Audio play interaction needed"));
+        next(1);
+    }
+
+    function next(num) {
+        document.getElementById('step' + num).classList.add('hidden');
+        document.getElementById('step' + (num + 1)).classList.remove('hidden');
+    }
+
+    function showFinal() {
+        document.getElementById('step3').classList.add('hidden');
+        document.getElementById('final').classList.remove('hidden');
+        audio.play(); // التأكيد على التشغيل
+        setInterval(createHeart, 300);
+    }
+
+    function createHeart() {
+        const heart = document.createElement('div');
+        heart.className = 'heart-fall';
+        heart.innerHTML = '❤️';
+        heart.style.left = Math.random() * 100 + 'vw';
+        heart.style.fontSize = (Math.random() * 20 + 20) + 'px';
+        heart.style.animation = 'fall ' + (Math.random() * 2 + 3) + 's linear forwards';
+        heart.style.color = '#ff4d6d';
+        document.body.appendChild(heart);
+        setTimeout(() => heart.remove(), 5000);
+    }
+</script>
+
+</body>
+</html>
